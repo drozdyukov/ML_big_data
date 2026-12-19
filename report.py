@@ -93,6 +93,6 @@ with PdfPages(R/"report.pdf") as pdf:
     label(.42,"Локальный запуск",14,teal,True)
     para(.377,"README.md содержит команды установки. В окружении Python 3.14 с Java 17 команда make all запускает обработку, обучение и сборку отчёта. Команда make test проверяет модель и подсчёт событий, make app открывает панель.")
     para(.257,"В reports находятся веса модели, порог, метрики, результаты по окнам и графики. Исходный CSV скачивается автоматически. Размер и CRC32 совпадают с архивом UCI.")
-    label(.156,"Затраты",14,teal,True)
-    para(.119,"Облачные расходы составили 0 ₽. Виртуальные машины, кластеры и проекты DataSphere не создавались. Локальная сессия Spark завершена.")
+    label(.156,"Исходный код и инструкция",14,teal,True)
+    fig.text(.08,.107,"github.com/drozdyukov/ML_big_data",color=teal,fontsize=12,url="https://github.com/drozdyukov/ML_big_data")
     save()
