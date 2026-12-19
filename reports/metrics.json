@@ -1,0 +1,94 @@
+{
+  "train_s": 0.07883808296173811,
+  "train": 7004,
+  "val": 7510,
+  "test": 35167,
+  "features": [
+    "p_min",
+    "pressure",
+    "p_std",
+    "temp",
+    "current",
+    "comp",
+    "valve",
+    "pressure_30",
+    "current_30",
+    "comp_30"
+  ],
+  "forest": {
+    "threshold": 0.7246863707142256,
+    "events": [
+      {
+        "start": "2020-04-18 00:00:00",
+        "end": "2020-04-18 23:59:00",
+        "lead_min": null,
+        "delay_min": 40,
+        "observed": 288
+      },
+      {
+        "start": "2020-05-29 23:30:00",
+        "end": "2020-05-30 06:00:00",
+        "lead_min": null,
+        "delay_min": 25,
+        "observed": 79
+      },
+      {
+        "start": "2020-06-05 10:00:00",
+        "end": "2020-06-07 14:30:00",
+        "lead_min": null,
+        "delay_min": 15,
+        "observed": 565
+      },
+      {
+        "start": "2020-07-15 14:30:00",
+        "end": "2020-07-15 19:00:00",
+        "lead_min": null,
+        "delay_min": 5,
+        "observed": 55
+      }
+    ],
+    "alarms": 22,
+    "false": 14,
+    "false_per_day": 0.11465294167827793,
+    "early": 0,
+    "detected": 4
+  },
+  "rule": {
+    "threshold": -7.930180000000001,
+    "events": [
+      {
+        "start": "2020-04-18 00:00:00",
+        "end": "2020-04-18 23:59:00",
+        "lead_min": null,
+        "delay_min": null,
+        "observed": 288
+      },
+      {
+        "start": "2020-05-29 23:30:00",
+        "end": "2020-05-30 06:00:00",
+        "lead_min": null,
+        "delay_min": null,
+        "observed": 79
+      },
+      {
+        "start": "2020-06-05 10:00:00",
+        "end": "2020-06-07 14:30:00",
+        "lead_min": null,
+        "delay_min": 55,
+        "observed": 565
+      },
+      {
+        "start": "2020-07-15 14:30:00",
+        "end": "2020-07-15 19:00:00",
+        "lead_min": null,
+        "delay_min": 115,
+        "observed": 55
+      }
+    ],
+    "alarms": 241,
+    "false": 227,
+    "false_per_day": 1.859015554354935,
+    "early": 0,
+    "detected": 2
+  }
+}

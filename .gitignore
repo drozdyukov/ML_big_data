@@ -1,0 +1,9 @@
+.venv/
+data/
+__pycache__/
+*.zip
+.DS_Store
+.localenv/
+spark-warehouse/
+artifacts/
+*.log

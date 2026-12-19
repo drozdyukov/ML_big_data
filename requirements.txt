@@ -1,0 +1,10 @@
+pyspark==4.1.1
+pandas==2.3.3
+pyarrow==24.0.0
+numpy==2.3.4
+matplotlib==3.10.8
+scikit-learn==1.8.0
+joblib==1.5.2
+psutil==7.1.0
+streamlit==1.68.0
+altair==6.4.0
