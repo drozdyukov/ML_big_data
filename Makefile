@@ -2,6 +2,7 @@ PY = .localenv/bin/python
 export JAVA_HOME := $(shell /usr/libexec/java_home -v 17 2>/dev/null || echo $$JAVA_HOME)
 export SPARK_LOCAL_IP = 127.0.0.1
 all: etl train report
+.NOTPARALLEL:
 etl:
 	$(PY) monitor.py etl.py
 train:

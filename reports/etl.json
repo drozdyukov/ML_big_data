@@ -1,8 +1,24 @@
 {
-  "csv_s": 2.212,
-  "parquet_s": 0.222,
-  "rows": 1516948,
-  "windows": 50782,
-  "csv_mb": 218.300507,
-  "parquet_mb": 17.533885
+  "rows": 8633888,
+  "windows": 74397,
+  "csv_mb": 1427.9639499999998,
+  "parquet_mb": 93.766867,
+  "by_year": {
+    "2020": {
+      "csv_s": 2.318,
+      "parquet_s": 0.293,
+      "rows": 1516948,
+      "windows": 50782,
+      "csv_mb": 218.300507,
+      "parquet_mb": 17.533885
+    },
+    "2022": {
+      "csv_s": 4.571,
+      "parquet_s": 0.133,
+      "rows": 7116940,
+      "windows": 23615,
+      "csv_mb": 1209.663443,
+      "parquet_mb": 76.232982
+    }
+  }
 }

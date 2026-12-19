@@ -1,8 +1,7 @@
 {
-  "train_s": 0.07883808296173811,
+  "train_s": 0.08322770800441504,
   "train": 7004,
   "val": 7510,
-  "test": 35167,
   "features": [
     "p_min",
     "pressure",
@@ -15,80 +14,212 @@
     "current_30",
     "comp_30"
   ],
-  "forest": {
-    "threshold": 0.7246863707142256,
-    "events": [
-      {
-        "start": "2020-04-18 00:00:00",
-        "end": "2020-04-18 23:59:00",
-        "lead_min": null,
-        "delay_min": 40,
-        "observed": 288
-      },
-      {
-        "start": "2020-05-29 23:30:00",
-        "end": "2020-05-30 06:00:00",
-        "lead_min": null,
-        "delay_min": 25,
-        "observed": 79
-      },
-      {
-        "start": "2020-06-05 10:00:00",
-        "end": "2020-06-07 14:30:00",
-        "lead_min": null,
-        "delay_min": 15,
-        "observed": 565
-      },
-      {
-        "start": "2020-07-15 14:30:00",
-        "end": "2020-07-15 19:00:00",
-        "lead_min": null,
-        "delay_min": 5,
-        "observed": 55
-      }
-    ],
-    "alarms": 22,
-    "false": 14,
-    "false_per_day": 0.11465294167827793,
-    "early": 0,
-    "detected": 4
+  "profiles": {
+    "2020": {
+      "start": "2020-02-01 00:05:00",
+      "end": "2020-09-01 04:00:00",
+      "median_samples": 30.0,
+      "valid": 49681
+    },
+    "2022": {
+      "start": "2022-04-28 12:35:00",
+      "end": "2022-07-28 12:25:00",
+      "median_samples": 303.0,
+      "valid": 23264
+    }
   },
-  "rule": {
-    "threshold": -7.930180000000001,
-    "events": [
-      {
-        "start": "2020-04-18 00:00:00",
-        "end": "2020-04-18 23:59:00",
-        "lead_min": null,
-        "delay_min": null,
-        "observed": 288
-      },
-      {
-        "start": "2020-05-29 23:30:00",
-        "end": "2020-05-30 06:00:00",
-        "lead_min": null,
-        "delay_min": null,
-        "observed": 79
-      },
-      {
-        "start": "2020-06-05 10:00:00",
-        "end": "2020-06-07 14:30:00",
-        "lead_min": null,
-        "delay_min": 55,
-        "observed": 565
-      },
-      {
-        "start": "2020-07-15 14:30:00",
-        "end": "2020-07-15 19:00:00",
-        "lead_min": null,
-        "delay_min": 115,
-        "observed": 55
-      }
-    ],
-    "alarms": 241,
-    "false": 227,
-    "false_per_day": 1.859015554354935,
-    "early": 0,
-    "detected": 2
+  "2020": {
+    "test": 35167,
+    "forest": {
+      "threshold": 0.7246863707142256,
+      "events": [
+        {
+          "start": "2020-04-18 00:00:00",
+          "end": "2020-04-18 23:59:00",
+          "lead_min": null,
+          "delay_min": 40.0,
+          "observed": 288,
+          "type": "air"
+        },
+        {
+          "start": "2020-05-29 23:30:00",
+          "end": "2020-05-30 06:00:00",
+          "lead_min": null,
+          "delay_min": 25.0,
+          "observed": 79,
+          "type": "air"
+        },
+        {
+          "start": "2020-06-05 10:00:00",
+          "end": "2020-06-07 14:30:00",
+          "lead_min": null,
+          "delay_min": 15.0,
+          "observed": 565,
+          "type": "air"
+        },
+        {
+          "start": "2020-07-15 14:30:00",
+          "end": "2020-07-15 19:00:00",
+          "lead_min": null,
+          "delay_min": 5.0,
+          "observed": 55,
+          "type": "air"
+        }
+      ],
+      "alarms": 22,
+      "false": 14,
+      "false_per_day": 0.11465294167827793,
+      "early": 0,
+      "detected": 4
+    },
+    "rule": {
+      "threshold": -7.930180000000001,
+      "events": [
+        {
+          "start": "2020-04-18 00:00:00",
+          "end": "2020-04-18 23:59:00",
+          "lead_min": null,
+          "delay_min": null,
+          "observed": 288,
+          "type": "air"
+        },
+        {
+          "start": "2020-05-29 23:30:00",
+          "end": "2020-05-30 06:00:00",
+          "lead_min": null,
+          "delay_min": null,
+          "observed": 79,
+          "type": "air"
+        },
+        {
+          "start": "2020-06-05 10:00:00",
+          "end": "2020-06-07 14:30:00",
+          "lead_min": null,
+          "delay_min": 55.0,
+          "observed": 565,
+          "type": "air"
+        },
+        {
+          "start": "2020-07-15 14:30:00",
+          "end": "2020-07-15 19:00:00",
+          "lead_min": null,
+          "delay_min": 115.0,
+          "observed": 55,
+          "type": "air"
+        }
+      ],
+      "alarms": 241,
+      "false": 227,
+      "false_per_day": 1.859015554354935,
+      "early": 0,
+      "detected": 2
+    }
+  },
+  "2022": {
+    "test": 23264,
+    "forest": {
+      "threshold": 0.7246863707142256,
+      "events": [
+        {
+          "start": "2022-06-04 10:19:24.300000",
+          "end": "2022-06-04 14:22:39.188000",
+          "lead_min": null,
+          "delay_min": 60.59,
+          "observed": 49,
+          "type": "air"
+        },
+        {
+          "start": "2022-07-11 10:10:18.948000",
+          "end": "2022-07-14 10:22:08.046000",
+          "lead_min": null,
+          "delay_min": 3459.68,
+          "observed": 711,
+          "type": "oil"
+        }
+      ],
+      "alarms": 3,
+      "false": 1,
+      "false_per_day": 0.012379642365887207,
+      "early": 0,
+      "detected": 2
+    },
+    "rule": {
+      "threshold": -7.930180000000001,
+      "events": [
+        {
+          "start": "2022-06-04 10:19:24.300000",
+          "end": "2022-06-04 14:22:39.188000",
+          "lead_min": null,
+          "delay_min": 30.6,
+          "observed": 49,
+          "type": "air"
+        },
+        {
+          "start": "2022-07-11 10:10:18.948000",
+          "end": "2022-07-14 10:22:08.046000",
+          "lead_min": null,
+          "delay_min": 1254.68,
+          "observed": 711,
+          "type": "oil"
+        }
+      ],
+      "alarms": 435,
+      "false": 421,
+      "false_per_day": 5.2118294360385145,
+      "early": 0,
+      "detected": 2
+    }
+  },
+  "drift": {
+    "p_min": {
+      "median20": 8.506,
+      "median22": 8.592,
+      "ks": 0.09583843247207693
+    },
+    "pressure": {
+      "median20": 8.964387096774193,
+      "median22": 8.954489246606784,
+      "ks": 0.03452888857015468
+    },
+    "p_std": {
+      "median20": 0.14887686354662327,
+      "median22": 0.09215191965269749,
+      "ks": 0.33312628594027416
+    },
+    "temp": {
+      "median20": 64.69435483870967,
+      "median22": 56.72313741721855,
+      "ks": 0.5998097713879176
+    },
+    "current": {
+      "median20": 2.1664999999999996,
+      "median22": 0.13081002885056686,
+      "ks": 0.37443518783768187
+    },
+    "comp": {
+      "median20": 1.0,
+      "median22": 1.0,
+      "ks": 0.1891693804163111
+    },
+    "valve": {
+      "median20": 0.0,
+      "median22": 0.0,
+      "ks": 0.19838256322974424
+    },
+    "pressure_30": {
+      "median20": 9.031713978494624,
+      "median22": 8.971931886069402,
+      "ks": 0.1882933028940435
+    },
+    "current_30": {
+      "median20": 2.0004489247311823,
+      "median22": 1.267903853299238,
+      "ks": 0.490688449588286
+    },
+    "comp_30": {
+      "median20": 0.8688172043010752,
+      "median22": 0.9389438943894389,
+      "ks": 0.6134266035366953
+    }
   }
 }
