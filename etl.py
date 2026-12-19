@@ -21,6 +21,15 @@ FIELDS = "TP2 TP3 H1 DV_pressure Reservoirs Oil_temperature Motor_current COMP D
 def extract():
     ROOT.mkdir(exist_ok=True)
     Path("reports").mkdir(exist_ok=True)
+    if CSV.is_file() and CSV.stat().st_size == 0x0D03005B:
+        import zlib
+
+        crc = 0
+        with CSV.open("rb") as stream:
+            for chunk in iter(lambda: stream.read(1024**2), b""):
+                crc = zlib.crc32(chunk, crc)
+        if crc == 0xA58D0C9F:
+            return
     for name, url in [
         (
             "mirror",
