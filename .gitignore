@@ -7,3 +7,5 @@ __pycache__/
 spark-warehouse/
 artifacts/
 *.log
+
+/MetroPT-results-*/
